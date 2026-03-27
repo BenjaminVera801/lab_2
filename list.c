@@ -79,6 +79,9 @@ void pushCurrent(List * list, void * data) {
     Node * nuevo = createNode(data);
     nuevo->next = list->current->next;
     list->current->next = nuevo;
+    if(list->current == list->tail){
+        list->tail = nuevo;
+    }
 }
 
 void * popFront(List * list) {
