@@ -8,3 +8,16 @@ Fri Mar 27 05:52:38 PM UTC 2026:
  tests:  0|6
 total_score: 0/60
 fb6efdb
+Fri Mar 27 06:01:55 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushCurrent’:
+list.c:79:20: error: too few arguments to function ‘createNode’
+   79 |     Node * nuevo = createNode();
+      |                    ^~~~~~~~~~
+list.c:25:8: note: declared here
+   25 | Node * createNode(void * data) {
+      |        ^~~~~~~~~~
+7f59692
