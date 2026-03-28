@@ -45,3 +45,15 @@ Fri Mar 27 06:34:18 PM UTC 2026:
  tests:  1|5
 total_score: 10/60
 68ce1a8
+Sat Mar 28 03:53:37 PM UTC 2026: 
+ list.c | 4 ++++
+ 1 file changed, 4 insertions(+)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:41:5: error: ‘list’ undeclared (first use in this function); did you mean ‘List’?
+   41 |     list->current = NULL;
+      |     ^~~~
+      |     List
+list.c:41:5: note: each undeclared identifier is reported only once for each function it appears in
+e9753b9
