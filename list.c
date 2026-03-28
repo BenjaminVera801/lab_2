@@ -47,13 +47,13 @@ List * createList(){
 //   - La segunda función retorna el dato del nodo a continuación del current y actualiza el current para que apunte a ese nodo.
 
 void * firstList(List * list){
-    if(list == NULL || list->head == NULL) return NULL;
+    if(list == NULL || list->head == NULL) return;
     list-> current = list->head;
     return list->current->data;
 }
 
 void * nextList(List * list){
-    if(list == NULL || list->current == NULL) return NULL;
+    if(list == NULL || list->current == NULL) return;
     list->current = list->current->next;
     if(list->current != NULL) return list->current->data;
     return NULL;
@@ -64,13 +64,13 @@ void * nextList(List * list){
 //   - La segunda función retorna el dato del nodo anterior a current y actualiza el current para que apunte a ese nodo.
 
 void * lastList(List * list){
-    if(list == NULL || list->tail == NULL) return NULL;
+    if(list == NULL || list->tail == NULL) return;
     list->current = list->tail;
     return list->current->data;
 }
 
 void * prevList(List * list){
-    if(list == NULL || list->current == NULL || list->current->prev == NULL) return NULL;
+    if(list == NULL || list->current == NULL || list->current->prev == NULL) return;
     list->current = list->current->prev;
     return list->current->data;
 }
@@ -79,9 +79,9 @@ void * prevList(List * list){
 // Puede utilizar la función Node* createNode(void * data) la cual crea, incializa y retorna un nodo con el dato correspondiente.
 
 void pushFront(List * list, void * data) {
-    if(list == NULL) return NULL;
+    if(list == NULL) return;
     
-    Node * nuevo = creatNode(data);
+    Node * nuevo = createNode(data);
     nuevo->next = list->head;
     nuevo->prev = NULL;
     
@@ -100,7 +100,7 @@ void pushBack(List * list, void * data) {
 // 5. Programe la función void pushCurrent(List * list, void* data), la cual agrega un dato a continuación del nodo apuntado por list->current.
 
 void pushCurrent(List * list, void * data) {
-    if(list == NULL || list->current == NULL) return NULL;
+    if(list == NULL || list->current == NULL) return;
     Node * nuevo = createNode(data);
     nuevo->next = list->current->next;
     nuevo->prev = list->current;

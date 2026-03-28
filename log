@@ -118,3 +118,37 @@ list.c:102:6: note: declared here
   102 | void pushCurrent(List * list, void * data) {
       |      ^~~~~~~~~~~
 46cd23b
+Sat Mar 28 04:48:39 PM UTC 2026: 
+ list.c | 14 +++++++-------
+ 1 file changed, 7 insertions(+), 7 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘firstList’:
+list.c:50:44: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+   50 |     if(list == NULL || list->head == NULL) return;
+      |                                            ^~~~~~
+list.c:49:8: note: declared here
+   49 | void * firstList(List * list){
+      |        ^~~~~~~~~
+list.c: In function ‘nextList’:
+list.c:56:47: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+   56 |     if(list == NULL || list->current == NULL) return;
+      |                                               ^~~~~~
+list.c:55:8: note: declared here
+   55 | void * nextList(List * list){
+      |        ^~~~~~~~
+list.c: In function ‘lastList’:
+list.c:67:44: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+   67 |     if(list == NULL || list->tail == NULL) return;
+      |                                            ^~~~~~
+list.c:66:8: note: declared here
+   66 | void * lastList(List * list){
+      |        ^~~~~~~~
+list.c: In function ‘prevList’:
+list.c:73:78: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+   73 |     if(list == NULL || list->current == NULL || list->current->prev == NULL) return;
+      |                                                                              ^~~~~~
+list.c:72:8: note: declared here
+   72 | void * prevList(List * list){
+      |        ^~~~~~~~
+63b9745
