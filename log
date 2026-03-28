@@ -158,3 +158,16 @@ Sat Mar 28 04:50:42 PM UTC 2026:
  tests:  11|1
 total_score: 50/60
 f6f9eee
+Sat Mar 28 05:11:35 PM UTC 2026: 
+ list.c | 14 +++++++++++++-
+ 1 file changed, 13 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:128:48: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+  128 |     if(list == NULL ||  list->current == NULL) return;
+      |                                                ^~~~~~
+list.c:127:8: note: declared here
+  127 | void * popCurrent(List * list) {
+      |        ^~~~~~~~~~
+a11e54b
