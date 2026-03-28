@@ -39,7 +39,7 @@ List * createList() {
     nuevo->head = NULL;
     nuevo->tail = NULL;
     nuevo->current = NULL;
-    return NULL;
+    return nuevo;
 }
 
 // 2. Programe las funciones void * firstList(List * list) y void * nextList(List * list).
