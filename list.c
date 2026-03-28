@@ -47,13 +47,13 @@ List * createList(){
 //   - La segunda función retorna el dato del nodo a continuación del current y actualiza el current para que apunte a ese nodo.
 
 void * firstList(List * list){
-    if(list == NULL || list->head == NULL) return;
+    if(list == NULL || list->head == NULL) return NULL;
     list-> current = list->head;
     return list->current->data;
 }
 
 void * nextList(List * list){
-    if(list == NULL || list->current == NULL) return;
+    if(list == NULL || list->current == NULL) return NULL;
     list->current = list->current->next;
     if(list->current != NULL) return list->current->data;
     return NULL;
@@ -64,13 +64,13 @@ void * nextList(List * list){
 //   - La segunda función retorna el dato del nodo anterior a current y actualiza el current para que apunte a ese nodo.
 
 void * lastList(List * list){
-    if(list == NULL || list->tail == NULL) return;
+    if(list == NULL || list->tail == NULL) return NULL;
     list->current = list->tail;
     return list->current->data;
 }
 
 void * prevList(List * list){
-    if(list == NULL || list->current == NULL || list->current->prev == NULL) return;
+    if(list == NULL || list->current == NULL || list->current->prev == NULL) return NULL;
     list->current = list->current->prev;
     return list->current->data;
 }
